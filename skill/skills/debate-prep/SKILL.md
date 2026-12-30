@@ -3,7 +3,7 @@ name: debate-prep
 description: "Universal debate-prep coach for ANY motion (Chinese or English). Use when the user asks to 写辩稿/立论/驳论/质询/对辩/自由辩论攻防/四辩总结/配时校字/陪练/模拟辩论/备赛包, or to turn a motion into pro/con scripts, attack/defense cards, or a handoff pack. Provides a motion-agnostic boilerplate template (通用废话模板), rebuttal & cross-exam design rules (branch handling, premise-attack, attribution), timing/word-count calibration, and version discipline. Not for non-debate writing."
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
   author: debate-prep
 ---
 
