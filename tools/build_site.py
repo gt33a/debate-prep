@@ -4,7 +4,7 @@ import shutil
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'site_src'
-FILES = ['README.md', 'templates/通用辩论废话模板.md', 'templates/universal-template.en.md',
+FILES = ['README.md', 'README.en.md', 'templates/通用辩论废话模板.md', 'templates/universal-template.en.md',
          'docs/方法论-驳论与质询设计.md', 'docs/配时与字数校准.md', 'docs/赛制与通用纪律.md',
          'docs/陪练评分表.md', 'motions/knowing-the-future/README.md', 'motions/retreat-is-cowardice/README.md']
 if OUT.exists():
