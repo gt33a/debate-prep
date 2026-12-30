@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## v1.6.0
+- 补遗漏：新增 pro/驳论与攻防精修版.md（本会话精修成果：5 合并驳论模块、20 攻/20 防分支卡、医疗"拆前提"分支），此前仅存于本地已删稿。
+- 刷新 COMMIT_LOG.md 至当前全部 commit。
+- VERSION 与 SKILL metadata.version 同步至 1.6.0。
+- README 增加精修版入口；回顾确认其余交付无遗漏。
+
+
 ## v1.5.0
 - Actions pin SHA＋dependabot；CI 加 windows-latest 矩阵；secret 扫描＋SECURITY.md。
 - release notes 分类（.github/release.yml）；release 附 checksums.txt；tag 须等于 VERSION。
