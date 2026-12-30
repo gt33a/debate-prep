@@ -90,3 +90,11 @@ git push -u origin main
 
 - 许可：MIT（见 `LICENSE`）。转载/引用请注明来源。
 - `.docx / .pdf / .zip` 为生成产物，不入库（见 `.gitignore`）；**md 为权威源**，用 `tools/` 再生 Word。
+
+## Language / 语言
+
+- English overview: [README.en.md](README.en.md)
+
+## 隐私
+
+- 公开文档（AUTHORS/CITATION）使用 GitHub noreply 邮箱；真实个人邮箱已移除。
