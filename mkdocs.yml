@@ -1,0 +1,15 @@
+site_name: debate-prep 辩论备赛武器库
+docs_dir: .
+site_dir: site
+theme:
+  name: material
+  language: zh
+nav:
+  - 首页: README.md
+  - 通用模板: templates/通用辩论废话模板.md
+  - 方法论: docs/方法论-驳论与质询设计.md
+  - 配时: docs/配时与字数校准.md
+  - 赛制: docs/赛制与通用纪律.md
+  - 陪练评分: docs/陪练评分表.md
+  - 辩题A 预知未来: motions/knowing-the-future/README.md
+  - 辩题B 知难而退: motions/retreat-is-cowardice/README.md
