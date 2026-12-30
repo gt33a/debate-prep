@@ -39,7 +39,7 @@ debate-prep/
 │   │   └── 模拟辩论与裁判/           # 两场九子智能体模拟实录+裁判报告
 │   └── retreat-is-cowardice/        # 知难而退是智慧 vs 懦弱
 │       ├── README.md / 包说明.md
-│       └── con/
+│       └── con-side/
 │           ├── 反方作战手册-浓缩.md
 │           ├── 反方备赛包-浓缩交接.md
 │           └── 反方备赛包-完整.md    # 赛制适配权威完整版
@@ -52,7 +52,7 @@ debate-prep/
 
 1. 进对应辩题目录，先读该目录 `README.md` 与"浓缩包"。
 2. 把浓缩包整份粘贴给另一个 AI 会话即可接续备赛（自包含、无需额外上下文）。
-3. 要逐字稿：读 `pro/正方五稿全案.md`（或 A4 `pro/上场速记卡.md`）或 `con/反方备赛包-完整.md`。
+3. 要逐字稿：读 `pro/正方五稿全案.md`（或 A4 `pro/上场速记卡.md`）或 `con-side/反方备赛包-完整.md`。
 4. 要 Word：`python tools/md2docx.py <含md的目录>`；要由 Word 回 md：`python tools/docx2md.py in.docx out.md`。
 
 ## 方法论速览（详见 docs/）
