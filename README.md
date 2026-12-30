@@ -104,6 +104,7 @@ git push -u origin main
 - 浏览站点：https://gt33a.github.io/debate-prep/
 - 陪练评分：[docs/陪练评分表.md](docs/陪练评分表.md)
 - 英文模板：[templates/universal-template.en.md](templates/universal-template.en.md)
+- 驳论/攻防精修版（5 模块＋20 攻 20 防分支卡）：[motions/knowing-the-future/pro/驳论与攻防精修版.md](motions/knowing-the-future/pro/驳论与攻防精修版.md)
 
 ## 项目落地（真实赛事经验）
 
