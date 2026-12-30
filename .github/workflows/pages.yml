@@ -24,6 +24,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install mkdocs-material
+      - run: python tools/build_site.py
       - run: mkdocs build
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
