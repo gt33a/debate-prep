@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v1.3.0
+- CI（.github/workflows/ci.yml）：mojibake 扫描、Windows 保留名扫描、skill 引用单一源漂移检查、md 相对链接检查；tag 推送自动打包 zip 并创建 release。
+- 单一源：tools/sync_skill_refs.py 从 templates/docs 同步 skill references；CI drift 检查防漂移。
+- docx2md 修正：首个 H1 之前的封面小字保持普通段落（不再误判标题）；重生成五稿全案/上场速记卡 md。
+
 ## 通用化（repo）
 - 新增 `templates/通用辩论废话模板.md`（辩题无关脚手架）。
 - 新增 `skill/`：DSH skill-only bundle `@local/dsh-debate-prep`（debate-prep skill，已安装进 profile）。
