@@ -44,7 +44,9 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - name: Assert tag matches VERSION
-        run: test "${{ github.ref_name }}" = "v$(cat VERSION)"
+        run: |
+          v=$(tr -d '\r\n' < VERSION)
+          test "${{ github.ref_name }}" = "v$v"
       - name: Build zip (no root prefix)
         run: zip -r "debate-prep-${{ github.ref_name }}.zip" . -x '.git/*'
       - name: Checksums
