@@ -29,21 +29,21 @@ Write-Output "A=$ownerA B=$ownerB mode=$Mode"
 if ($Mode -eq "org") {
     if ($OrgName -eq "") { $OrgName = "$Repo-joint" }
     try {
-        Invoke-RestMethod -Method Post -Uri "https://api.github.com/orgs" -Headers $HA -Body (@{ login = $OrgName; profile_name = $OrgName } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+        Invoke-RestMethod -Method Post -Uri "https://api.github.com/orgs" -Headers $HA -Body (@{ login = $OrgName; profile_name = $OrgName } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
         Write-Output "org created: $OrgName"
     } catch { Write-Output "org may exist; continuing." }
-    Invoke-RestMethod -Method Put -Uri "https://api.github.com/orgs/$OrgName/memberships/$ownerB" -Headers $HA -Body (@{ role = "admin" } | ConvertTo-Json) -ContentType "application/json" | Out-Null
-    Invoke-RestMethod -Method Patch -Uri "https://api.github.com/user/memberships/orgs/$OrgName" -Headers $HB -Body (@{ state = "active" } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+    Invoke-RestMethod -Method Put -Uri "https://api.github.com/orgs/$OrgName/memberships/$ownerB" -Headers $HA -Body (@{ role = "admin" } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
+    Invoke-RestMethod -Method Patch -Uri "https://api.github.com/user/memberships/orgs/$OrgName" -Headers $HB -Body (@{ state = "active" } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
     Write-Output "B joined org as owner."
     try {
-        Invoke-RestMethod -Method Post -Uri "https://api.github.com/orgs/$OrgName/repos" -Headers $HA -Body (@{ name = $Repo; description = $Description; private = [bool]$Private; auto_init = $false } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+        Invoke-RestMethod -Method Post -Uri "https://api.github.com/orgs/$OrgName/repos" -Headers $HA -Body (@{ name = $Repo; description = $Description; private = [bool]$Private; auto_init = $false } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
     } catch { Write-Output "repo may exist; continuing." }
     $full = "$OrgName/$Repo"
 } else {
     try {
-        Invoke-RestMethod -Method Post -Uri "https://api.github.com/user/repos" -Headers $HA -Body (@{ name = $Repo; description = $Description; private = [bool]$Private; auto_init = $false } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+        Invoke-RestMethod -Method Post -Uri "https://api.github.com/user/repos" -Headers $HA -Body (@{ name = $Repo; description = $Description; private = [bool]$Private; auto_init = $false } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
     } catch { Write-Output "repo may exist; continuing." }
-    Invoke-RestMethod -Method Put -Uri "https://api.github.com/repos/$ownerA/$Repo/collaborators/$ownerB" -Headers $HA -Body (@{ permission = "push" } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+    Invoke-RestMethod -Method Put -Uri "https://api.github.com/repos/$ownerA/$Repo/collaborators/$ownerB" -Headers $HA -Body (@{ permission = "push" } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
     $inv = Invoke-RestMethod -Uri "https://api.github.com/user/repository_invitations" -Headers $HB
     $mine = $inv | Where-Object { $_.repository.full_name -eq "$ownerA/$Repo" } | Select-Object -First 1
     if ($mine) { Invoke-RestMethod -Method Patch -Uri "https://api.github.com/user/repository_invitations/$($mine.id)" -Headers $HB | Out-Null; Write-Output "B accepted collaborator." }
@@ -71,11 +71,11 @@ foreach ($f in $files) {
     $b64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes($f.FullName))
     $payload = @{ message = "add $rel$coauthor"; content = $b64 }
     try { $ex = Invoke-RestMethod -Uri $uri -Headers $H; if ($ex.sha) { $payload.sha = $ex.sha } } catch { }
-    Invoke-RestMethod -Method Put -Uri $uri -Headers $H -Body ($payload | ConvertTo-Json -Depth 5) -ContentType "application/json" | Out-Null
+    Invoke-RestMethod -Method Put -Uri $uri -Headers $H -Body ($payload | ConvertTo-Json -Depth 5) -ContentType "application/json; charset=utf-8" | Out-Null
     $n++
     Write-Output "[$n/$($files.Count)] $rel"
 }
-Invoke-RestMethod -Method Put -Uri "https://api.github.com/repos/$full/topics" -Headers $HA -Body (@{ names = @("debate", "debate-prep", "chinese", "markdown", "joint-work") } | ConvertTo-Json) -ContentType "application/json" | Out-Null
+Invoke-RestMethod -Method Put -Uri "https://api.github.com/repos/$full/topics" -Headers $HA -Body (@{ names = @("debate", "debate-prep", "chinese", "markdown", "joint-work") } | ConvertTo-Json) -ContentType "application/json; charset=utf-8" | Out-Null
 $contrib = Invoke-RestMethod -Uri "https://api.github.com/repos/$full/contributors" -Headers $HA
 Write-Output ("contributors: " + (($contrib | ForEach-Object { $_.login }) -join ", "))
 Write-Output "DONE https://github.com/$full  ($n files, joint)"
