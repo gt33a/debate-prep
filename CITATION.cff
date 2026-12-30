@@ -1,0 +1,10 @@
+﻿cff-version: 1.2.0
+title: debate-prep
+message: If you use this prep pack, please cite both authors.
+authors:
+  - name: gt33a
+    email: lengqing_0824@qq.com
+  - name: 黄智远
+    email: 1109617835@qq.com
+license: MIT
+
