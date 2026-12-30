@@ -104,3 +104,9 @@ git push -u origin main
 - 浏览站点：https://gt33a.github.io/debate-prep/
 - 陪练评分：[docs/陪练评分表.md](docs/陪练评分表.md)
 - 英文模板：[templates/universal-template.en.md](templates/universal-template.en.md)
+
+## 项目落地（真实赛事经验）
+
+- **有项目落地经验**：本备赛体系已用于 **2026 年 12 月校辩论赛（四场）** 的实际备赛与上场，形成可复用流程：辩题拆解 → 五稿/卡片化弹药库 → 配时校准 → 模拟辩论＋裁判复盘 → 开源发布（CI/自动 release/双语站点）。
+- 赛事报道（公众号，含比赛现场截图）：https://mp.weixin.qq.com/s/m8OIoPGulTVmmpnXILYhIw
+- 落地证据链：repo 内两场模拟实录＋裁判评审报告＋上场速记卡＋CI/发布流水线。
