@@ -1,0 +1,297 @@
+# Commit Log（UTF-8，无乱码）
+
+## 2d6f116  gt33a  2026-12-30T14:29:47Z
+
+fix: send API bodies as UTF-8 (charset=utf-8) to avoid mojibake
+
+## e78f40f  gt33a  2026-12-30T14:29:45Z
+
+fix: send API bodies as UTF-8 (charset=utf-8) to avoid mojibake
+
+## 2184080  gt33a  2026-12-30T14:24:55Z
+
+add tools/md2docx.py
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 5214eb8  黄智远  2026-12-30T14:24:53Z
+
+add tools/docx2md.py
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 3ff0a42  gt33a  2026-12-30T14:24:51Z
+
+add templates/通用辩论废话模板.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 86fe00c  黄智远  2026-12-30T14:24:50Z
+
+add skill/skills/debate-prep/references/universal-template.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 5b82910  gt33a  2026-12-30T14:24:48Z
+
+add skill/skills/debate-prep/references/timing.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 92f726b  黄智远  2026-12-30T14:24:46Z
+
+add skill/skills/debate-prep/references/methodology.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 72fe007  gt33a  2026-12-30T14:24:44Z
+
+add skill/skills/debate-prep/SKILL.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 8be491c  黄智远  2026-12-30T14:24:42Z
+
+add skill/README.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## a2cd596  gt33a  2026-12-30T14:24:40Z
+
+add skill/package.json
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 682c805  黄智远  2026-12-30T14:24:39Z
+
+add skill/cordis.patch.yml
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 1995059  gt33a  2026-12-30T14:24:37Z
+
+add motions/retreat-is-cowardice/con/反方备赛包-浓缩交接.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## cdf5dd7  黄智远  2026-12-30T14:24:35Z
+
+add motions/retreat-is-cowardice/con/反方备赛包-完整.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 977716b  gt33a  2026-12-30T14:24:33Z
+
+add motions/retreat-is-cowardice/con/反方作战手册-浓缩.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## e600a00  黄智远  2026-12-30T14:24:32Z
+
+add motions/retreat-is-cowardice/包说明.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 7712594  gt33a  2026-12-30T14:24:30Z
+
+add motions/retreat-is-cowardice/README.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 3364298  黄智远  2026-12-30T14:24:28Z
+
+add motions/knowing-the-future/模拟辩论与裁判/辩论赛实录-第二场.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## f6b596c  gt33a  2026-12-30T14:24:25Z
+
+add motions/knowing-the-future/模拟辩论与裁判/辩论赛实录-第一场.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 4ad575e  黄智远  2026-12-30T14:24:23Z
+
+add motions/knowing-the-future/模拟辩论与裁判/裁判评审报告-第二场.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 2926a6e  gt33a  2026-12-30T14:24:21Z
+
+add motions/knowing-the-future/模拟辩论与裁判/裁判评审报告-第一场.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 9ddff01  黄智远  2026-12-30T14:24:19Z
+
+add motions/knowing-the-future/pro/超浓缩上下文.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 3a2435f  gt33a  2026-12-30T14:24:17Z
+
+add motions/knowing-the-future/pro/正方浓缩包.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## cbf631f  黄智远  2026-12-30T14:24:12Z
+
+add motions/knowing-the-future/pro/正方五稿全案.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 12ec0f6  gt33a  2026-12-30T14:24:09Z
+
+add motions/knowing-the-future/pro/交接包-精简版.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## afe848b  黄智远  2026-12-30T14:24:08Z
+
+add motions/knowing-the-future/pro/交接包-立论缺陷诊断与修补.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## b20d7cb  gt33a  2026-12-30T14:24:06Z
+
+add motions/knowing-the-future/pro/上场速记卡.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 4fecafd  黄智远  2026-12-30T14:24:04Z
+
+add motions/knowing-the-future/辩题速览包-双向.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## fb7ae38  gt33a  2026-12-30T14:24:02Z
+
+add motions/knowing-the-future/转移包说明.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 1aafb06  黄智远  2026-12-30T14:24:00Z
+
+add motions/knowing-the-future/README.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 54437e0  gt33a  2026-12-30T14:23:58Z
+
+add docs/配时与字数校准.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 124c487  黄智远  2026-12-30T14:23:57Z
+
+add docs/赛制与通用纪律.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## a36435c  gt33a  2026-12-30T14:23:55Z
+
+add docs/方法论-驳论与质询设计.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## fd3e2cc  黄智远  2026-12-30T14:23:52Z
+
+add README.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## a120959  gt33a  2026-12-30T14:23:50Z
+
+add publish_joint.ps1
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 9760cb4  黄智远  2026-12-30T14:23:49Z
+
+add publish_github.ps1
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 687958f  gt33a  2026-12-30T14:23:47Z
+
+add publish.ps1
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 179de3f  黄智远  2026-12-30T14:23:46Z
+
+add PUBLISH.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## e563559  gt33a  2026-12-30T14:23:44Z
+
+add LICENSE
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## afba0d5  黄智远  2026-12-30T14:23:42Z
+
+add CITATION.cff
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## fc1888e  gt33a  2026-12-30T14:23:41Z
+
+add CHANGELOG.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## ec6ab3c  黄智远  2026-12-30T14:23:39Z
+
+add AUTHORS.md
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
+## 485c6f4  gt33a  2026-12-30T14:23:38Z
+
+add .gitignore
+
+Co-authored-by: gt33a <lengqing_0824@qq.com>
+Co-authored-by: 黄智远 <1109617835@qq.com>
+
