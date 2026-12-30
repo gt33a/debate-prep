@@ -9,3 +9,8 @@ Joint debate-prep armory: two motions (Knowing the future is happiness / Retreat
 - Releases are built by CI on tag push (zip attached, no root prefix).
 
 License MIT. Authors: gt33a & 黄智远 (see AUTHORS.md).
+
+## Real-world deployment (landed project experience)
+
+- Shipped/landed: used for a real university debate tournament (Dec 2026, four rounds) — end-to-end prep (motion analysis, five scripts, card ammo, timing calibration, simulated debates + judge review) and open-source release (CI, auto releases, bilingual site).
+- Coverage (WeChat article, includes match screenshots): https://mp.weixin.qq.com/s/m8OIoPGulTVmmpnXILYhIw
