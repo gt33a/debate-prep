@@ -1,5 +1,189 @@
 # Commit Log（UTF-8，无乱码）
 
+## b97a886  gt33a  2026-12-30T15:52:16Z
+
+docs: add real-tournament landed-project experience + coverage link
+
+## 02ae964  gt33a  2026-12-30T15:52:15Z
+
+docs: add real-tournament landed-project experience + coverage link
+
+## e904fc3  gt33a  2026-12-30T15:39:02Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## 6940693  gt33a  2026-12-30T15:39:00Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## 7d72bb4  gt33a  2026-12-30T15:38:57Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## 4a3a383  gt33a  2026-12-30T15:38:55Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## 7386338  gt33a  2026-12-30T15:38:53Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## d66dc50  gt33a  2026-12-30T15:38:50Z
+
+fix: CRLF-safe VERSION assert + mkdocs child docs_dir staging
+
+## dacb4c6  gt33a  2026-12-30T15:35:22Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 43b5897  gt33a  2026-12-30T15:35:19Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## fa6be75  gt33a  2026-12-30T15:35:17Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 0f4f21f  gt33a  2026-12-30T15:35:15Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 2aa9ab4  gt33a  2026-12-30T15:35:13Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 3b2442f  gt33a  2026-12-30T15:35:09Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## c9a4ad2  gt33a  2026-12-30T15:35:07Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 8ef0e8f  gt33a  2026-12-30T15:35:05Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## ad8825e  gt33a  2026-12-30T15:35:04Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 8177f22  gt33a  2026-12-30T15:35:01Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## d74eba9  gt33a  2026-12-30T15:35:00Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 9ac9104  gt33a  2026-12-30T15:34:44Z
+
+v1.5.0 ci
+
+## 19e3950  gt33a  2026-12-30T15:34:08Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 55f6700  gt33a  2026-12-30T15:34:06Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 96ecb6c  gt33a  2026-12-30T15:34:03Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## a06c83f  gt33a  2026-12-30T15:34:01Z
+
+v1.5.0: pinned actions + windows matrix + secrets/version checks + roundtrip + pages + governance
+
+## 90d4739  gt33a  2026-12-30T15:12:26Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 709fb3a  gt33a  2026-12-30T15:12:23Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 0484e25  gt33a  2026-12-30T15:12:22Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 5794994  gt33a  2026-12-30T15:12:20Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 6afc2f5  gt33a  2026-12-30T15:12:18Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 11ad1bf  gt33a  2026-12-30T15:12:16Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 6cc0f92  gt33a  2026-12-30T15:12:14Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 689a2a0  gt33a  2026-12-30T15:12:12Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 959f89a  gt33a  2026-12-30T15:12:10Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## c556604  gt33a  2026-12-30T15:12:08Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 3b8e198  gt33a  2026-12-30T15:12:05Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## c5db39d  gt33a  2026-12-30T15:12:03Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 7dc8cc3  gt33a  2026-12-30T15:12:01Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## a567f58  gt33a  2026-12-30T15:11:59Z
+
+v1.4.0: tag milestones + privacy + zip layout + trigger index + governance
+
+## 9b5c18d  gt33a  2026-12-30T14:59:14Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## e03b632  gt33a  2026-12-30T14:59:12Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## 19d56fd  gt33a  2026-12-30T14:59:10Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## cf6ebc2  gt33a  2026-12-30T14:59:07Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## 494ed10  gt33a  2026-12-30T14:59:05Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## cd57941  gt33a  2026-12-30T14:59:03Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## 3e026d2  gt33a  2026-12-30T14:59:01Z
+
+v1.3.0: CI + single-source sync + docx2md cover fix
+
+## 97ed3a9  gt33a  2026-12-30T14:49:12Z
+
+docs: refresh UTF-8 commit log
+
 ## 4b6c946  gt33a  2026-12-30T14:48:54Z
 
 docs: point references to con-side
@@ -330,4 +514,3 @@ add .gitignore
 
 Co-authored-by: gt33a <lengqing_0824@qq.com>
 Co-authored-by: 黄智远 <1109617835@qq.com>
-
