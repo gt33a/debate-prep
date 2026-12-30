@@ -18,7 +18,7 @@ Write-Output "auth ok: $owner"
 
 try {
     $body = @{ name = $Repo; description = $Description; private = [bool]$Private; auto_init = $false } | ConvertTo-Json
-    $r = Invoke-RestMethod -Method Post -Uri "https://api.github.com/user/repos" -Headers $H -Body $body -ContentType "application/json"
+    $r = Invoke-RestMethod -Method Post -Uri "https://api.github.com/user/repos" -Headers $H -Body $body -ContentType "application/json; charset=utf-8"
     Write-Output "created: $($r.html_url)"
 } catch {
     Write-Output "repo may already exist; continuing to upload."
@@ -36,7 +36,7 @@ foreach ($f in $files) {
         $existing = Invoke-RestMethod -Uri $uri -Headers $H
         if ($existing.sha) { $payload.sha = $existing.sha }
     } catch { }
-    Invoke-RestMethod -Method Put -Uri $uri -Headers $H -Body ($payload | ConvertTo-Json -Depth 5) -ContentType "application/json" | Out-Null
+    Invoke-RestMethod -Method Put -Uri $uri -Headers $H -Body ($payload | ConvertTo-Json -Depth 5) -ContentType "application/json; charset=utf-8" | Out-Null
     $n++
     Write-Output "[$n/$($files.Count)] $rel"
 }
