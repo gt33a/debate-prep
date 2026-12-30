@@ -49,6 +49,7 @@ def _md_table(tbl):
 def convert(docx_path, md_path):
     doc = Document(docx_path)
     lines = []
+    seen_h1 = False
     for child in doc.element.body.iterchildren():
         if child.tag == qn('w:p'):
             par = Paragraph(child, doc)
@@ -57,7 +58,11 @@ def convert(docx_path, md_path):
                 continue
             size, ea, bold = _first_run_props(par)
             if size >= 16:
+                seen_h1 = True
                 lines.append('# ' + text)
+            elif not seen_h1:
+                # cover preamble before the first H1 stays plain text, not a heading
+                lines.append(text)
             elif size >= 13:
                 lines.append('## ' + text)
             elif size >= 11.5 and ea == '黑体':
