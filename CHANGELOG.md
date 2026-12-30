@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v1.4.0
+- tag 里程碑修正：v1.1.0 重指向编码防复发完成点；v1.0.0–v1.3.0 改 annotated tag 带里程碑说明。
+- 隐私：AUTHORS/CITATION 改 GitHub noreply 邮箱，移除真实个人邮箱。
+- zip 布局：CI release zip 无根前缀；PUBLISH 说明手动 zip 含根前缀。
+- 临场检索：模板加触发条件索引＋赛制变体换算；配时 docs 加自由辩卡实测字数表。
+- 治理：CONTRIBUTING、issue/PR 模板、英文 README.en.md。
+
+
 ## v1.3.0
 - CI（.github/workflows/ci.yml）：mojibake 扫描、Windows 保留名扫描、skill 引用单一源漂移检查、md 相对链接检查；tag 推送自动打包 zip 并创建 release。
 - 单一源：tools/sync_skill_refs.py 从 templates/docs 同步 skill references；CI drift 检查防漂移。
