@@ -43,3 +43,8 @@
 ```bash
 gh repo create debate-prep --public --source . --remote origin --push
 ```
+
+## zip 布局说明
+
+- CI 打的 release zip **不带根前缀**（解压即项目文件）。
+- 手动 `Compress-Archive` 的本地 zip 含 `debate-prep/` 根前缀（解压多一层），二者内容一致。
