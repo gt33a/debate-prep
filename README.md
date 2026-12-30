@@ -98,3 +98,9 @@ git push -u origin main
 ## 隐私
 
 - 公开文档（AUTHORS/CITATION）使用 GitHub noreply 邮箱；真实个人邮箱已移除。
+
+## 站点 / 评分 / 英文模板
+
+- 浏览站点：https://gt33a.github.io/debate-prep/
+- 陪练评分：[docs/陪练评分表.md](docs/陪练评分表.md)
+- 英文模板：[templates/universal-template.en.md](templates/universal-template.en.md)
