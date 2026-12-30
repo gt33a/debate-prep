@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v1.5.0
+- Actions pin SHA＋dependabot；CI 加 windows-latest 矩阵；secret 扫描＋SECURITY.md。
+- release notes 分类（.github/release.yml）；release 附 checksums.txt；tag 须等于 VERSION。
+- docx2md 往返测试进 CI；VERSION 与 SKILL metadata.version 同步校验。
+- CODEOWNERS＋branch protection；mkdocs Pages 站点。
+- 英文通用模板＋陪练四维评分表。
+
+
 ## v1.4.0
 - tag 里程碑修正：v1.1.0 重指向编码防复发完成点；v1.0.0–v1.3.0 改 annotated tag 带里程碑说明。
 - 隐私：AUTHORS/CITATION 改 GitHub noreply 邮箱，移除真实个人邮箱。
