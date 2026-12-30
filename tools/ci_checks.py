@@ -87,6 +87,36 @@ def links():
     return 0
 
 
+def version():
+    vf = (ROOT / 'VERSION').read_text(encoding='utf-8').strip()
+    m = re.search(r'version:\s*"([^"]+)"', (ROOT / 'skill/skills/debate-prep/SKILL.md').read_text(encoding='utf-8'))
+    sv = m.group(1) if m else None
+    if vf != sv:
+        print('VERSION MISMATCH:', vf, sv)
+        return 1
+    print('version: clean', vf)
+    return 0
+
+
+def secrets():
+    pats = [r'ghp_[A-Za-z0-9]{36}', r'github_pat_[A-Za-z0-9_]{20,}', r'AKIA[0-9A-Z]{16}',
+            r'-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----']
+    bad = []
+    for p in files():
+        if p.suffix.lower() in BINARY_EXT:
+            continue
+        t = p.read_text(encoding='utf-8', errors='replace')
+        for pat in pats:
+            if re.search(pat, t):
+                bad.append(str(p.relative_to(ROOT)))
+                break
+    if bad:
+        print('SECRETS:', bad)
+        return 1
+    print('secrets: clean')
+    return 0
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'mojibake'
-    sys.exit({'mojibake': mojibake, 'reserved': reserved, 'drift': drift, 'links': links}[cmd]())
+    sys.exit({'mojibake': mojibake, 'reserved': reserved, 'drift': drift, 'links': links, 'version': version, 'secrets': secrets}[cmd]())
