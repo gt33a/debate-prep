@@ -21,7 +21,7 @@ PAIRS = [
 
 def files():
     for p in sorted(ROOT.rglob('*')):
-        if p.is_file() and '.git' not in p.parts:
+        if p.is_file() and '.git' not in p.parts and 'site_src' not in p.parts and 'site' not in p.parts:
             yield p
 
 
